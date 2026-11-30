@@ -102,7 +102,7 @@ export const Footer = () => {
 					<Col xs={12}>
 						<div className={styles.copyright}>
 							<p>
-								© 2026 Lorenzo Panzera - All rights reserved |{" "}
+								© 2026 Lorenzo Panzera - All rights reserved | P.IVA 01287640252 |{" "}
 								<Link href={RouteEnum.PRIVACY_POLICY}>Privacy Policy</Link>
 							</p>
 							<p>
